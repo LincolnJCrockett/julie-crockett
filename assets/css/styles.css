@@ -25,6 +25,8 @@
   --civic: #a2482e;   /* brick / town-hall red   */
   --family: #5d7f4b;  /* park green               */
 
+  --gold: #d99a2b;    /* center of the logo       */
+
   --accent: var(--ink);
 
   --serif: "Lora", "Lora Fallback", Georgia, "Times New Roman", serif;
@@ -138,7 +140,7 @@ p { margin: 0 0 1em; }
   aspect-ratio: 1;
   border-radius: 50%;
   object-fit: cover;
-  box-shadow: 0 0 0 6px var(--paper), 0 0 0 7px var(--rule), var(--shadow);
+  box-shadow: 0 0 0 6px var(--paper), 0 0 0 10px var(--gold), var(--shadow);
 }
 .hero h1 { margin-bottom: .35em; }
 .tagline {
