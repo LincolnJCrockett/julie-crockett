@@ -6,9 +6,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Family | Julie Schwendiman Crockett</title>
   <meta name="description" content="Julie Schwendiman Crockett: family.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/fonts/lora.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body class="family">
@@ -25,13 +24,14 @@
   </header>
 
   <main>
-    <section class="page-hero">
+    <section class="page-hero has-canvas has-fieldgoal">
       <img src="assets/img/family-nebraska.jpg" alt="">
       <div class="wrap">
         <div class="bar"></div>
         <h1>Family</h1>
-        <p>Originally from Lincoln, Nebraska, I've moved from coast to coast with my husband and three sons.</p>
+        <p>Originally from Lincoln, Nebraska, I've moved coast to coast with my husband and three sons.</p>
       </div>
+      <canvas id="fieldgoal" aria-hidden="true"></canvas>
     </section>
 
     <!-- Growing up -->
@@ -40,7 +40,7 @@
         <div>
           <p>I grew up as the youngest of five with my family in Lincoln, Nebraska. My parents raised my siblings and me to believe in Jesus Christ as members of The Church of Jesus Christ of Latter-day Saints, of which I am still a member. I graduated from Lincoln Southeast High School and to this day won't miss a Huskers game. Go Big Red!</p>
         </div>
-        <div class="img-placeholder">Photo: growing up in Lincoln</div>
+        <img src="assets/img/family-growing-up.jpg" width="512" height="365" alt="Julie's family on a couch in red Nebraska shirts">
       </div>
     </section>
 
@@ -50,7 +50,7 @@
         <div>
           <p>After graduating from Swarthmore, I moved to Concord, MA. In 1999, my husband Sterling and I got married in the Seattle Washington Temple.</p>
         </div>
-        <div class="img-placeholder">Photo: wedding</div>
+        <img src="assets/img/family-wedding.jpg" width="1000" height="1500" alt="Julie and Sterling on their wedding day outside the Seattle Washington Temple">
       </div>
     </section>
 
@@ -60,14 +60,14 @@
         <div>
           <p>In 2001, we moved to Bothell, Washington, where I had two sons, Lincoln and Quincy. In 2012, we moved across the country again to Belmont, Massachusetts, where my youngest son, Garrison, was born. I have been incredibly proud to see two of my sons graduate from high school and go on to college.</p>
         </div>
-        <div class="img-placeholder">Photo: family with the boys</div>
+        <img src="assets/img/family-boys.jpg" width="1400" height="788" alt="Julie and Sterling with their three sons">
       </div>
     </section>
 
     <!-- Women in the family -->
     <section class="section">
       <div class="wrap">
-        <p class="women-text">I am inspired by the women in my family, whether they be my amazing sisters, my mom Jill, or my grandmothers and great-grandmothers. The women in my family have always been an example to me.</p>
+        <p class="women-text">The women in my family have always been an inspiration to me, and I am proud to be related to each of them. I am especially grateful for my mom, Jill, who was always there for me, and freely gave love to everyone she knew.</p>
         <div class="portrait-row">
           <img src="assets/img/women-jill.jpg" alt="Julie's mom, Jill">
           <img src="assets/img/women-2.png" alt="Black-and-white portrait of a woman in Julie's family">
@@ -92,5 +92,6 @@
     </div>
   </footer>
 
+  <script src="assets/js/fieldgoal.js"></script>
 </body>
 </html>

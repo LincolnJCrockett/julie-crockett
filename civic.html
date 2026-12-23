@@ -6,9 +6,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Serving Belmont | Julie Schwendiman Crockett</title>
   <meta name="description" content="Julie Schwendiman Crockett: civic engagement in Belmont, MA.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/fonts/lora.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body class="civic">
@@ -25,13 +24,14 @@
   </header>
 
   <main>
-    <section class="page-hero">
+    <section class="page-hero has-canvas has-playground">
       <img src="assets/img/pq-park-ribbon.jpg" alt="">
       <div class="wrap">
         <div class="bar"></div>
         <h1>Serving Belmont</h1>
         <p>A Town Meeting Member for over a decade, I've worked to make Belmont a great community for families and students.</p>
       </div>
+      <canvas id="playground" aria-hidden="true"></canvas>
     </section>
 
     <!-- Town Meeting -->
@@ -48,7 +48,7 @@
           </ul>
         </div>
         <figure class="figure">
-          <img src="assets/img/belmont-journal.jpg" alt="Julie Crockett on the Belmont Journal">
+          <img src="assets/img/belmont-journal.jpg" width="480" height="270" alt="Julie Crockett on the Belmont Journal">
         </figure>
       </div>
     </section>
@@ -68,7 +68,7 @@
             </ul>
           </div>
           <figure class="figure">
-            <img src="assets/img/pq-park-sign.jpg" alt="Group at the Welcome to Pequossette Park sign">
+            <img src="assets/img/pq-park-sign.jpg" width="526" height="395" alt="Group at the Welcome to Pequossette Park sign">
           </figure>
         </div>
       </div>
@@ -86,7 +86,7 @@
           </ul>
         </div>
         <figure class="figure">
-          <img src="assets/img/campaign-jim-williams.jpg" alt="Julie with the Jim Williams campaign team">
+          <img src="assets/img/campaign-jim-williams.jpg" width="1800" height="1014" alt="Julie with the Jim Williams campaign team">
         </figure>
       </div>
     </section>
@@ -133,5 +133,6 @@
     </div>
   </footer>
 
+  <script src="assets/js/playground.js"></script>
 </body>
 </html>

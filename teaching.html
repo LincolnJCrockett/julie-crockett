@@ -6,9 +6,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Teaching | Julie Schwendiman Crockett</title>
   <meta name="description" content="Julie Schwendiman Crockett: teaching experience and education.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/fonts/lora.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body class="teaching">
@@ -25,13 +24,14 @@
   </header>
 
   <main>
-    <section class="page-hero">
+    <section class="page-hero has-canvas">
       <img src="assets/img/teaching-whiteboard.jpg" alt="">
       <div class="wrap">
         <div class="bar"></div>
         <h1>Teaching</h1>
         <p>Experienced educator with a lifelong love of teaching, learning, and helping students fulfill their potential.</p>
       </div>
+      <canvas id="field" aria-hidden="true"></canvas>
     </section>
 
     <section class="section">
@@ -83,7 +83,8 @@
             </ul>
           </article>
 
-          <article class="role">
+          <article class="role with-photo">
+            <div>
             <div class="when">Sep 1999 – May 2002</div>
             <h3>Physics/Math Teacher, Dorm Parent</h3>
             <div class="where">Middlesex School, Concord MA</div>
@@ -92,6 +93,8 @@
               <li>Initiated and implemented curriculum changes, designed supplemental course materials, updated course descriptions.</li>
               <li>As an active leader in a residential learning community, played an integral role in helping students feel socially and emotionally connected and supported by peers and adults, and advised students on academic and adjustment issues.</li>
             </ul>
+            </div>
+            <img src="assets/img/teaching-students.jpg" width="639" height="479" alt="Julie working through a physics problem with a student at a whiteboard">
           </article>
 
         </div>
@@ -203,5 +206,6 @@
     </div>
   </footer>
 
+  <script src="assets/js/field.js"></script>
 </body>
 </html>
